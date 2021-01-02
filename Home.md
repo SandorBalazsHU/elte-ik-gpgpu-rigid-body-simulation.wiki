@@ -1,4 +1,4 @@
-#Welcome to the elte-ik-gpgpu-rigid-body-simulation wiki!
+# Welcome to the elte-ik-gpgpu-rigid-body-simulation wiki!
 
 ## GPU accelerated rigid body simulation with OpenGL and OpenCL.
 
